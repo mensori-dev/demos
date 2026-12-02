@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Нет соединения — Пар</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14100d">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-180.png">
+<style>
+  :root{--bg:#14100d;--panel:#1d1713;--line:rgba(242,232,218,.12);--ink:#f2e8da;--muted:#a89684;--copper:#c9824f}
+  *{box-sizing:border-box}
+  body{
+    margin:0;min-height:100svh;background:var(--bg);color:var(--ink);
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+    display:grid;place-items:center;padding:24px;
+  }
+  .card{width:min(460px,100%);background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:30px 26px;text-align:center}
+  img{width:92px;height:92px;border-radius:22px;display:block;margin:0 auto 18px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:26px;line-height:1.15;letter-spacing:-.02em;margin:0 0 10px}
+  p{color:var(--muted);font-size:15px;line-height:1.6;margin:0 0 20px}
+  p b{color:var(--ink);font-weight:500}
+  a{display:inline-block;background:var(--copper);color:#170f0a;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:999px}
+  a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+  .hint{margin:16px 0 0;font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="card">
+  <img src="icons/icon-192.png" width="92" height="92" alt="">
+  <h1>Нет соединения</h1>
+  <p>Страница не загрузилась из сети. <b>Меню и контакты уже сохранены</b> в приложении, они открываются и без интернета.</p>
+  <a href="./">Открыть меню</a>
+  <p class="hint">Проверьте связь и обновите страницу.</p>
+</div>
+</body>
+</html>
