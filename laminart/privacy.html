@@ -8,31 +8,37 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#F2ECE2">
 <style>
+  /* Hallmark — job: privacy page — theme: Cream and brass (by request — client palette) — posture: committed — hero: none — nav: back link — footer: none */
+  @font-face{font-family:'Prata';src:url('fonts/prata-cyrillic.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+  @font-face{font-family:'Prata';src:url('fonts/prata-latin.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:'Golos Text';src:url('fonts/golos-cyrillic.woff2') format('woff2');font-weight:400 900;font-style:normal;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+  @font-face{font-family:'Golos Text';src:url('fonts/golos-latin.woff2') format('woff2');font-weight:400 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
   :root{
     --bg:#F2ECE2;--panel:#FBF7F0;--ink:#211D18;--mute:#6A6055;
-    --accent:#8A5E18;--line:#C6B9A4;
-    --serif:Georgia,"Times New Roman",serif;
-    --sans:system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --accent:#8A5E18;--accent-dark:#6E4A11;--line:#C6B9A4;
+    --serif:'Prata',Georgia,"Times New Roman",serif;
+    --sans:'Golos Text',system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   }
   *{box-sizing:border-box}
   html{overflow-x:clip}
   body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:17px/1.65 var(--sans)}
   a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
-  a:hover{color:#6E4A11}
+  a:hover{color:var(--accent-dark)}
+  a:active{opacity:.7}
   a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
   .wrap{width:min(800px,100% - 36px);margin-inline:auto;padding:44px 0 72px}
   h1{font-family:var(--serif);font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.12;letter-spacing:-.025em;margin:0 0 8px;text-wrap:balance}
   h2{font-weight:650;font-size:19px;margin:32px 0 8px;letter-spacing:-.01em;text-wrap:balance}
   p{margin:0 0 12px}
-  .top{display:inline-flex;align-items:baseline;gap:9px;margin-bottom:26px;text-decoration:none;color:var(--ink)}
+  .top{display:inline-flex;align-items:baseline;gap:8px;margin-bottom:24px;text-decoration:none;color:var(--ink)}
   .top b{font-family:var(--serif);font-weight:400;font-size:21px}
   .top sup{font-size:10px;color:var(--accent)}
-  .note{background:var(--panel);border:1.5px solid var(--line);border-radius:4px;padding:16px 18px;margin:24px 0;font-size:15px;color:var(--mute)}
+  .note{background:var(--panel);border:1.5px solid var(--line);border-radius:4px;padding:16px;margin:24px 0;font-size:15px;color:var(--mute)}
   .note b{color:var(--ink)}
   dl{display:grid;grid-template-columns:190px 1fr;gap:8px 16px;margin:16px 0 0;font-size:15px}
   dt{color:var(--mute)}
   dd{margin:0}
-  @media (max-width:620px){dl{grid-template-columns:1fr;gap:2px 0}dd{margin-bottom:10px}}
+  @media (max-width:620px){dl{grid-template-columns:1fr;gap:2px 0}dd{margin-bottom:8px}}
 </style>
 </head>
 <body>
@@ -80,7 +86,7 @@
   <p>Демонстрационная страница не ставит рекламных cookie и не подключает счётчики. Если на рабочем сайте появится аналитика, в этом разделе будет перечень сервисов и срок хранения их cookie.</p>
 
   <h2>9. Фотографии на сайте</h2>
-  <p>На демонстрационной странице стоят фотографии работ компании «ЛаминАрт» из её открытой группы ВКонтакте. Чужих изображений и стоковых фото нет. После запуска сайта компания подтверждает право на использование этих снимков.</p>
+  <p>На демонстрационной странице стоят фотографии работ компании «ЛаминАрт» из её открытой группы ВКонтакте. Чужих изображений и стоковых фото нет. После запуска сайта компания подтверждает право на использование этих снимков. Шрифты Prata и Golos Text распространяются по лицензии SIL Open Font License и лежат на сайте компании.</p>
 
   <h2>10. Изменения</h2>
   <p>Новую редакцию публикуем на этой странице и меняем дату сверху. Существенные изменения не действуют задним числом.</p>
