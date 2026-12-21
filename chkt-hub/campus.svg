@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 335">
+<defs>
+<linearGradient id="wall" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b2d8ff"/></linearGradient>
+<linearGradient id="pane" x2=".8" y2="1"><stop stop-color="#1244ae"/><stop offset="1" stop-color="#5ca4fe"/></linearGradient>
+<linearGradient id="leaf" x2=".9" y2=".3"><stop stop-color="#98f1cf"/><stop offset="1" stop-color="#13b5ad"/></linearGradient>
+<g id="window"><path fill="url(#pane)" d="M0 0h19v26H0z"/><path stroke="#bce0ff" stroke-width="2" d="M9 0v26M0 8h19"/><path fill="#fff" d="M-2 26h23v3H-2z"/></g>
+<g id="row"><use href="#window"/><use href="#window" x="30"/><use href="#window" x="60"/><use href="#window" x="90"/><use href="#window" x="120"/></g>
+<g id="wing"><path fill="url(#wall)" d="M0 0h165v131H0z"/><path fill="#83bbff" d="M165 0h39v131h-39z"/><path fill="#80bafd" d="M0 0v8h165V0z"/><path fill="#e1f4ff" d="M-5-7h214v8H-5z"/><use href="#row" x="13" y="13"/><use href="#row" x="13" y="52"/><use href="#row" x="13" y="91"/><path stroke="#4481cf" stroke-width="10" stroke-dasharray="27 12" d="M178 13v108m13 0V13"/></g>
+<g id="tree"><path fill="url(#leaf)" d="M0 0C-43 0-19-91 0-91S43 0 0 0"/><path stroke="#176990" stroke-width="4" fill="none" stroke-linecap="round" d="M0 16v-67m0 32-12-13M0-29l10-11"/></g>
+</defs>
+<circle cx="265" cy="170" r="151" fill="#83caff" opacity=".19"/>
+<g fill="none" stroke="#a8e1ff" opacity=".45"><ellipse cx="255" cy="171" rx="254" ry="98" transform="rotate(-18 255 171)"/><circle cx="265" cy="170" r="167" stroke-dasharray="3 8"/></g>
+<path fill="#94d6ff" d="M51 99q2-14 16-14 11-27 34-7 20-6 28 21zm311-29q4-11 17-11 17-27 37 0 14-1 16 11z"/>
+<g fill="#ffd678"><path d="m144 40 4 12 12 4-12 4-4 12-4-12-12-4 12-4zM448 106l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><circle cx="46" cy="165" r="5"/></g>
+<ellipse cx="254" cy="284" rx="232" ry="24" fill="#0c359f" opacity=".42"/>
+<path fill="#7faeff" d="M47 266h409l29 17H20z"/><path fill="#cfeaff" d="M20 283h465v5H20z"/>
+<use href="#wing" x="61" y="139"/><use href="#wing" x="259" y="139"/>
+<path stroke="#fff" stroke-width="4" d="M245 113V24"/><path fill="#fff" d="M247 25c26-10 36 11 67 0v34c-32 10-43-10-67 0z"/><path fill="#05b5bb" d="M247 44c26-10 36 11 67 0v15c-32 10-43-10-67 0z"/>
+<path fill="#5788d6" d="M152 134h214v136H152z"/><path fill="url(#wall)" d="M154 128h181v142H154z"/>
+<path fill="#2157b2" d="M169 153h151v111H169z"/><path fill="url(#pane)" d="M174 159h141v100H174z"/>
+<path stroke="#a5daff" stroke-width="3" d="M185 160v98m33-98v98m26-98v98m26-98v98m33-98v98M170 181h148m-148 30h148"/>
+<path stroke="#fff" stroke-width="15" d="M165 146v117m37-117v117m85-117v117m37-117v117"/>
+<path fill="#83b5fa" d="M145 135h200v17H145z"/><path fill="#fff" d="M139 135 245 75l105 60v10H139z"/><path fill="#a2cfff" d="m160 132 85-47 84 47z"/><path fill="#fff" d="m175 130 70-39 69 39z"/>
+<text font-family="Arial" font-size="21" font-weight="bold" fill="#1351c1" x="223" y="126">ЧКТ</text>
+<path fill="#80aef2" d="M146 260h196v9h9v9h10v9H128v-9h9v-9h9z"/><path stroke="white" stroke-width="4" d="M146 260h196m-205 9h214m-223 9h233"/>
+<use href="#tree" x="56" y="262"/><use href="#tree" transform="translate(101 279) scale(.7)"/><use href="#tree" x="440" y="265"/><use href="#tree" transform="translate(400 276) scale(.6)"/>
+</svg>
